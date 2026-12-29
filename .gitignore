@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build / package output
+build/
+dist/
+*.spec.bak
+
+# Local release binaries (upload through GitHub Releases)
+release/v*/
+release/*.zip
+release/*.exe
+
+# Generated reports, logs and review artifacts
+output/
+*.log
+FileOrganizer_Review.zip
+开发文件自动整理工具.miora
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
